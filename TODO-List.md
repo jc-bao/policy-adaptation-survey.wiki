@@ -3,6 +3,11 @@
  - [ ] meta-learning for low-frequency disturbance adaptation
  - [ ] different adapation modules. (TConv, RNN, MLP, Diff.)
  - [ ] adaptation training pipeline. 
+ - [ ] *visualizer
+ - [ ] *complex dynamic 
+ - [ ] retest in OOD case. 
+ - [ ] meta-learning for embedding. 
+ - [ ] OOD in x and e. 
 
 # L2
 
