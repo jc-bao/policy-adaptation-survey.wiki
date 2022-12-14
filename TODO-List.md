@@ -5,6 +5,7 @@
  - [ ] adaptation training pipeline. 
  - [x] visualizer
  - [x] complex dynamic 
+ - [ ] trajectory generator
  - [ ] retest in OOD case. 
  - [ ] meta-learning for embedding. 
  - [ ] OOD in x and e. 
