@@ -12,8 +12,7 @@
 # L2
 
  - [ ] adaptive MPC baseline
- - [ ] harder environ
-
+ - [ ] harder environments
 # L3
 
  - [ ] hydra for configuration
