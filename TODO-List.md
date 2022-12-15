@@ -6,6 +6,8 @@
  - [x] visualizer
  - [x] complex dynamic 
  - [x] trajectory generator
+ - [x] first order delay
+ - [ ] scale up residue dynamic dimension
  - [ ] collision avoidance. 
  - [ ] retest in OOD case. 
  - [ ] meta-learning for embedding. 
