@@ -7,16 +7,19 @@
  - [x] complex dynamic 
  - [x] trajectory generator
  - [x] first order delay
- - [ ] scale up residue dynamic dimension
- - [ ] collision avoidance. 
- - [ ] retest in OOD case. 
+ - [x] scale up residue dynamic dimension
+ - [x] collision avoidance. 
+ - [x] retest in OOD case. 
  - [ ] meta-learning for embedding. 
  - [ ] OOD in x and e. 
+ - [ ] bi-linear network. 
 
 # L2
 
  - [ ] adaptive MPC baseline
- - [ ] harder environments
+ - [x] harder environments
+ - [ ] SAC 
+
 # L3
 
  - [ ] hydra for configuration
