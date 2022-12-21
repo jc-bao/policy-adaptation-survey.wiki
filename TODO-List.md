@@ -12,7 +12,8 @@
  - [x] retest in OOD case. 
  - [ ] meta-learning for embedding. 
  - [ ] OOD in x and e. 
- - [ ] bi-linear network. 
+ - [x] bi-linear network. 
+ - [x] different dense connection architecture. 
 
 # L2
 
