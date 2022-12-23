@@ -16,6 +16,7 @@
  - [ ] predict with e
  - [x] bi-linear network. 
  - [x] different dense connection architecture. 
+ - [ ] tracking experiment
 
 # L2
 
