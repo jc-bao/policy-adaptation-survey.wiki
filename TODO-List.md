@@ -12,6 +12,8 @@
  - [x] retest in OOD case. 
  - [ ] meta-learning for embedding. 
  - [ ] OOD in x and e. 
+ - [ ] Direct predict
+ - [ ] predict with e
  - [x] bi-linear network. 
  - [x] different dense connection architecture. 
 
