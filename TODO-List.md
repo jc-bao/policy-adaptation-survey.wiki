@@ -1,7 +1,7 @@
 # L1
 
  - [ ] meta-learning for low-frequency disturbance adaptation
- - [ ] different adapation modules. (TConv, RNN, MLP, Diff.)
+ - [x] different adapation modules. (TConv, RNN, MLP, Diff.)
  - [ ] adaptation training pipeline. 
  - [x] visualizer
  - [x] complex dynamic 
