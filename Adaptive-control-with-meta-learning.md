@@ -1,6 +1,8 @@
 This is a basic overview of meta-learning for adaptive control. 
 The question we want to answer here is: 
 > Which scenario is most suitable for gradient-based meta-RL-based adaptive control? 
+> Evaluation matrics: sample efficiency, final performance, performance in OOD/none-OOD case. 
+> Possible uncertainty: model mismatch, parameter uncertainty. 
 
 * [Original MAML paper](https://arxiv.org/abs/1703.03400) [🐙Code](https://github.com/tristandeleu/pytorch-maml-rl)
   * Task: running in different directions -> **Discrete task with different reward.**
@@ -27,3 +29,7 @@ The question we want to answer here is:
   * Approach: 1) latent dynamic variable: inference with data. 
   * Contribution: argument MBRL with stochastic latent variable. 
   * Limitation: human collected data; limited expressive capability. 
+* [Evolutionary Meta-Learning](https://arxiv.org/abs/2003.01239)
+  * Task: sim2real -> **model mismatch, noise**. Altered payload, slippery ground.
+  * Approach: 1) Batch Hill-Climbing adaptation operator. -> noise tolerance. 2) evolutionary strategy for meta-learning. 
+  * Limitation: 1) 150s adaptation data. 2) 
