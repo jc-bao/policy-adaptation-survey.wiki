@@ -2,7 +2,7 @@ This is a basic overview of meta-learning for adaptive control.
 The question we want to answer here is: 
 > Which scenario is most suitable for gradient-based meta-RL-based adaptive control? 
 
-* [Original MAML paper](https://arxiv.org/abs/1703.03400)
+* [Original MAML paper](https://arxiv.org/abs/1703.03400) [🐙Code](https://github.com/tristandeleu/pytorch-maml-rl)
   * Task: running in different directions -> **Discrete task with different reward.**
   * Approach: classic gradient-based meta-learning
   * Contribution: first paper. 
@@ -12,13 +12,18 @@ The question we want to answer here is:
   * Approach: Chinese restaurant process to automatically maintain a set of policies during the test. (training procedure is the same as MAML)
   * Contribution: 1) compared with k-shot adaptation: more expressive. 2) compare with continuous learning: less prone to overfitting to a single task. 
   * Limitation: 1) small margin. 2) not compare with the RMA series work. (i.e. not using the knowledge of changing parameters of the environment. )
-* [Meta strategy optimization](https://arxiv.org/abs/1909.12995)
+* [Meta strategy optimization](https://arxiv.org/abs/1909.12995) [🐙Code] (https://github.com/VincentYu68/policy_transfer)
   * Task: **model mismatch**, dynamic change, the environment changes: weakened motor, motor offset, carrying objects, sim2real, slope angle changes. 
   * Approach: 1) training: choose the best context variable $c$, then optimize the policy given that task. 2) testing: optimize context variable $c$ with random optimization. 
   * Contribution: 1) compared with direct projection: more expressive. 2) using a lower dimensional embedding to control a policy. 
   * Limitation: not using physical parameters. Just like low-dimensional meta-learning. 
-* [Neural-fly](https://arxiv.org/abs/2205.06908)
+* [Neural-fly](https://arxiv.org/abs/2205.06908) [🐙Code](https://github.com/aerorobotics/neural-fly)
   * Task: Quadcopter control in winds -> **Complex model.**
   * Approach: learnable residue dynamic + model-based. 
   * Contribution: the residue model meta-learning framework. (basis function+rubustness guarantee)
   * Limitation: 15min real-world data. 
+* [Flight with suspended payloads](https://arxiv.org/abs/2004.11345)   [🐙code](https://github.com/suneelbelkhale/model-based-meta-rl-for-flight)   [🐙related code](https://github.com/quanvuong/handful-of-trials-pytorch)
+  * Task: transporting suspended payloads. The payload weight might change. -> **Dynamic model uncertainty.**
+  * Approach: 1) latent dynamic variable: inference with data. 
+  * Contribution: argument MBRL with stochastic latent variable. 
+  * Limitation: human collected data; limited expressive capability. 
