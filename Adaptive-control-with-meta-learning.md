@@ -1,0 +1,18 @@
+This is a basic overview of meta-learning for adaptive control. 
+The question we want to answer here is: 
+> Which scenario is most suitable for gradient-based meta-RL-based adaptive control? 
+
+* [Original MAML paper](https://arxiv.org/abs/1703.03400)
+  * Task: running in different directions -> **Discrete task with different reward.**
+  * Approach: classic gradient-based meta-learning
+  * Contribution: first paper. 
+  * Limitation: 1) discrete task. 2) not using the environment parameters
+* [Deep Online Learning via Meta-Learning](https://arxiv.org/abs/1812.07671)
+  * Task: 1) changing environment parameters: running in different slopes, malfunction of different models. -> need to identify the environmental parameters and avoid overfitting during the online adaptation 2) **environment changes with different frequencies**: malfunction of the randomly chosen motor given a period. 
+  * Approach: Chinese restaurant process to automatically maintain a set of policies during the test. (training procedure is the same as MAML)
+  * Contribution: 1) compared with k-shot adaptation: more expressive. 2) compare with continuous learning: less prone to overfitting to a single task. 
+  * Limitation: 1) small margin. 2) not compare with the RMA series work. (i.e. not using the knowledge of changing parameters of the environment. )
+
+
+
+
