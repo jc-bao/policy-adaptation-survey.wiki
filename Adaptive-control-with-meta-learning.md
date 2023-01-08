@@ -13,11 +13,12 @@ The question we want to answer here is:
   * Contribution: 1) compared with k-shot adaptation: more expressive. 2) compare with continuous learning: less prone to overfitting to a single task. 
   * Limitation: 1) small margin. 2) not compare with the RMA series work. (i.e. not using the knowledge of changing parameters of the environment. )
 * [Meta strategy optimization](https://arxiv.org/abs/1909.12995)
-  * Task: **model mismatch**, dynamic change, environment changes: weakened motor, motor offset, carrying objects, sim2real, slope angle changes. 
+  * Task: **model mismatch**, dynamic change, the environment changes: weakened motor, motor offset, carrying objects, sim2real, slope angle changes. 
   * Approach: 1) training: choose the best context variable $c$, then optimize the policy given that task. 2) testing: optimize context variable $c$ with random optimization. 
   * Contribution: 1) compared with direct projection: more expressive. 2) using a lower dimensional embedding to control a policy. 
   * Limitation: not using physical parameters. Just like low-dimensional meta-learning. 
-
-
-
-
+* [Neural-fly](https://arxiv.org/abs/2205.06908)
+  * Task: Quadcopter control in winds -> **Complex model.**
+  * Approach: learnable residue dynamic + model-based. 
+  * Contribution: the residue model meta-learning framework. (basis function+rubustness guarantee)
+  * Limitation: 15min real-world data. 
