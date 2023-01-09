@@ -31,7 +31,7 @@ Update policy during the deployment.
 * Cons: Slow, more real-world data. 
 * Approaches: 
   * Whole policy: MAML
-  * Embedding: Suspended payload (inference), Evolutionary meta (evolution), 
+  * Embedding: Suspended payload (inference), Evolutionary meta (evolution), Strategy optimization (random search), Neural-fly (linear combination. )
 
 ## Inference-based meta-learning
 
