@@ -6,6 +6,45 @@ The question we want to answer here is:
 
 > Possible uncertainty: model mismatch, parameter uncertainty. 
 
+# Overview of different approaches
+
+* Model-based v.s. Model-free: 
+  * MB: sample efficiency, real-world data
+  * MF: better performance, less real-world data (leverage simulation)
+  * We hope: to make policy learned in simulators adaptable in the real world. 
+* Gradient-based meta-learning v.s. Inference-based meta-learning
+  * Gradient: expressive
+  * Inference: fast
+  * We hope: to combine two approaches. 
+* Update partial model v.s. update all
+  * Partial: Theoretical guarantee, Sample efficiency 
+  * Entire: Simple, Expressive
+  * We hope: to update the entire policy in sim for performance and partial policy in real for sample efficiency. 
+
+# Meta learning for adaptive control
+
+## Gradient-based meta-learning
+
+Update policy during the deployment. 
+
+* Pros: More experssive
+* Cons: Slow, more real-world data. 
+* Approaches: 
+  * Whole policy: MAML
+  * Embedding: Suspended payload (inference), Evolutionary meta (evolution), 
+
+## Inference-based meta-learning
+
+Not updating policy during the deployment. 
+
+* Pros: fast, less real-world data. 
+* Cons: sim2real gap
+* Approaches: 
+  * Whole policy: RNN policy
+  * Embedding: RMA
+
+# Related Papers
+
 * [Original MAML paper](https://arxiv.org/abs/1703.03400) [🐙Code](https://github.com/tristandeleu/pytorch-maml-rl)
   * Task: running in different directions -> **Discrete task with different reward.**
   * Approach: classic gradient-based meta-learning
