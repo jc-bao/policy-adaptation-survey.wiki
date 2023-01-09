@@ -1,7 +1,9 @@
 This is a basic overview of meta-learning for adaptive control. 
 The question we want to answer here is: 
 > Which scenario is most suitable for gradient-based meta-RL-based adaptive control? 
+
 > Evaluation matrics: sample efficiency, final performance, performance in OOD/none-OOD case. 
+
 > Possible uncertainty: model mismatch, parameter uncertainty. 
 
 * [Original MAML paper](https://arxiv.org/abs/1703.03400) [🐙Code](https://github.com/tristandeleu/pytorch-maml-rl)
@@ -24,7 +26,7 @@ The question we want to answer here is:
   * Approach: learnable residue dynamic + model-based. 
   * Contribution: the residue model meta-learning framework. (basis function+rubustness guarantee)
   * Limitation: 15min real-world data. 
-* [Flight with suspended payloads](https://arxiv.org/abs/2004.11345)   [🐙code](https://github.com/suneelbelkhale/model-based-meta-rl-for-flight)   [🐙related code](https://github.com/quanvuong/handful-of-trials-pytorch)
+* [Flight with suspended payloads](https://arxiv.org/abs/2004.11345)   [🐙Code](https://github.com/suneelbelkhale/model-based-meta-rl-for-flight)   [🐙related code](https://github.com/quanvuong/handful-of-trials-pytorch)
   * Task: transporting suspended payloads. The payload weight might change. -> **Dynamic model uncertainty.**
   * Approach: 1) latent dynamic variable: inference with data. 
   * Contribution: argument MBRL with stochastic latent variable. 
