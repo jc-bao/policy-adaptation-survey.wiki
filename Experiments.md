@@ -11,21 +11,13 @@
     * Whole: 
       * MAML $\pi(x_t)$
     * Partial: 
-      * Evolution, inference, optimization, gradient $\pi(x_t, c)$
-  * Combined
+      * Evolution, inference, optimization, gradient, assemble $\pi(x_t, c)$
+  * _Combined_
+    * RMA + Trainable $\hat{z}$ / last layer / Residue policy
   * Expert $\pi(x,e)$
 * Model-based family
-  * Vanilla: 
-  * Inference
-    * Whole: 
-    * Partial: 
-  * Gradient
-    * Whole: 
-      * MB-MAML
-    * Partial: 
-      * Neural-fly family. 
-  * Combined
-  * Expert
+  * Basically the same as MFRL. 
+  * But can introduce more prior information. 
 
 # Matric
 
