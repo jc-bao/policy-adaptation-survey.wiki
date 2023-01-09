@@ -49,7 +49,12 @@ Not updating policy during the deployment.
   * Task: running in different directions -> **Discrete task with different reward.**
   * Approach: classic gradient-based meta-learning
   * Contribution: first paper. 
-  * Limitation: 1) discrete task. 2) not using the environment parameters
+  * Limitation: 1) discrete task. 2) not using the environment parameters'
+* [MBRL Meta learning](https://arxiv.org/abs/1803.11347)
+  * Task: disable motor, terrain change, block physical properties -> **Environment parameters in OOD cases.**
+  * Approach: MBRL + Meta RL 
+  * Contribution: First MB Meta RL paper. 
+  * Limitation: number of real-world data needed. 
 * [Deep Online Learning via Meta-Learning](https://arxiv.org/abs/1812.07671)
   * Task: 1) changing environment parameters: running in different slopes, malfunction of different models. -> need to identify the environmental parameters and avoid overfitting during the online adaptation 2) **environment changes with different frequencies**: malfunction of the randomly chosen motor given a period. 
   * Approach: Chinese restaurant process to automatically maintain a set of policies during the test. (training procedure is the same as MAML)
