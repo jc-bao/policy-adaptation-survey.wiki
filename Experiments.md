@@ -4,9 +4,9 @@
   * Vanilla $\pi(x_t)$: robust control, worst performance. 
   * Inference
     * Whole: 
-      * RNN $\pi(x_t, \dots, x_{t-T})$
+      * RNN $\pi(x_t, \dots, x_{t-T})$: no structure. 
     * Partial: 
-      * RMA $\pi(x_t,\hat{z_t})$
+      * RMA $\pi(x_t,\hat{z_t})$: comparable to 
   * Gradient
     * Whole: 
       * MAML $\pi(x_t)$
