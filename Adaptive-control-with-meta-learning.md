@@ -50,7 +50,7 @@ Not updating policy during the deployment.
   * Approach: classic gradient-based meta-learning
   * Contribution: first paper. 
   * Limitation: 1) discrete task. 2) not using the environment parameters'
-* [MBRL Meta learning](https://arxiv.org/abs/1803.11347)
+* [MBRL Meta learning](https://arxiv.org/abs/1803.11347) [🐙Code](https://github.com/iclavera/learning_to_adapt)
   * Task: disable motor, terrain change, block physical properties -> **Environment parameters in OOD cases.**
   * Approach: MBRL + Meta RL 
   * Contribution: First MB Meta RL paper. 
