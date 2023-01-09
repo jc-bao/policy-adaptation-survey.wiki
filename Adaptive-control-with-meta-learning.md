@@ -29,7 +29,8 @@ The question we want to answer here is:
   * Approach: 1) latent dynamic variable: inference with data. 
   * Contribution: argument MBRL with stochastic latent variable. 
   * Limitation: human collected data; limited expressive capability. 
-* [Evolutionary Meta-Learning](https://arxiv.org/abs/2003.01239)
+* [Evolutionary Meta-Learning](https://arxiv.org/abs/2003.01239) [🐙Code](https://github.com/google-research/google-research/tree/master/es_maml)
   * Task: sim2real -> **model mismatch, noise**. Altered payload, slippery ground.
-  * Approach: 1) Batch Hill-Climbing adaptation operator. -> noise tolerance. 2) evolutionary strategy for meta-learning. 
-  * Limitation: 1) 150s adaptation data. 2) 
+  * Approach: 1) Batch Hill-Climbing adaptation operator. (Gaussian perturbation in the evolutionary algorithm. ) -> noise tolerance. 2) evolutionary strategy for meta-learning. 
+  * Contribution: 1) non-differentiable, noise-tolerant adaptation operator. 2) real robot. 3) compared with the gradient-based method: 
+  * Limitation: 1) 150s adaptation data. 2) not continuous gradient. 
