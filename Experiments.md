@@ -18,7 +18,7 @@
 * Model-based family
   * Basically the same as MFRL. 
   * But can introduce more prior information. 
-  * 1️⃣ Model-based RMA 
+  * 1️⃣ Model-based RMA: training on real-world data. 
 * Oracle: PID, which can access all information. (including the force.)
 
 # Matric
