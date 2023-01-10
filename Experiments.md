@@ -11,9 +11,9 @@
     * Whole: 
       * 1️⃣ MAML $\pi(x_t)$
     * Partial: 
-      * 1️⃣  Evolution, inference, optimization, gradient, assemble $\pi(x_t, c)$
+      * 1️⃣ Evolution, inference, optimization, gradient, assemble $\pi(x_t, c)$
   * _Combined_
-    * 1️⃣  RMA + Trainable $\hat{z}$ / last layer / Residue policy
+    * 1️⃣ RMA + Trainable $\hat{z}$ / last layer / Residue policy
   * Expert $\pi(x,e)$
 * Model-based family
   * Basically the same as MFRL. 
