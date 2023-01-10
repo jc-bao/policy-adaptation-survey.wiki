@@ -18,6 +18,7 @@
 * Model-based family
   * Basically the same as MFRL. 
   * But can introduce more prior information. 
+* Oracle: PID which can access to all information. (including the force.)
 
 # Matric
 
