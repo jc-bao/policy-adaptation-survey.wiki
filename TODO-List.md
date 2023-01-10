@@ -1,8 +1,8 @@
 # L1
 
- - [ ] meta-learning for low-frequency disturbance adaptation
+ - [x] meta-learning for low-frequency disturbance adaptation
  - [x] different adapation modules. (TConv, RNN, MLP, Diff.)
- - [ ] adaptation training pipeline. 
+ - [x] adaptation training pipeline. 
  - [x] visualizer
  - [x] complex dynamic 
  - [x] trajectory generator
@@ -10,13 +10,13 @@
  - [x] scale up residue dynamic dimension
  - [x] collision avoidance. 
  - [x] retest in OOD case. 
- - [ ] meta-learning for embedding. 
- - [ ] OOD in x and e. 
- - [ ] Direct predict
- - [ ] predict with e
+ - [x] meta-learning for embedding. 
+ - [x] OOD in x and e. 
+ - [x] Direct predict
+ - [x] predict with e
  - [x] bi-linear network. 
  - [x] different dense connection architecture. 
- - [ ] tracking experiment
+ - [x] tracking experiment
 
 # L2
 
