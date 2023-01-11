@@ -1,4 +1,4 @@
-# RMA's limitation
+# RMA's perspective
 
 * No feedback during the identification
   * test case: ❓ 
