@@ -55,6 +55,11 @@ Not updating policy during the deployment.
   * Approach: 1) meta-learned advantage function. -> no reward needed. 2) offset policy -> better exploration. $\theta_{\text{explore}}=\theta+\theta_{\text{offset}}$
   * Contribution: 1) works on dynamic changes between the task. (dynamic changes, sensor drift, missing reward function. )
   * Limitation: 1) 10 episodes 2) relatively simple test case. 
+* [Linear Representation Meta-Reinforcement](https://arxiv.org/2101.04750)
+  * Task: 
+  * Approach: 1) linear network + adaptor network for last layer. 
+  * Contribution: 1) better OOD performance 2) 8x sample efficiency. 
+  * Limitation: 
 * [MBRL Meta learning](https://arxiv.org/abs/1803.11347) [🐙Code](https://github.com/iclavera/learning_to_adapt)
   * Task: disable motor, terrain change, block physical properties -> **Environment parameters in OOD cases.**
   * Approach: MBRL + Meta RL 
