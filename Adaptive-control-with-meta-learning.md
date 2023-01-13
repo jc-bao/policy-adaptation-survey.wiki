@@ -56,7 +56,7 @@ Not updating policy during the deployment.
   * Contribution: 1) works on dynamic changes between the task. (dynamic changes, sensor drift, missing reward function. )
   * Limitation: 1) 10 episodes 2) relatively simple test case. 
 * [Linear Representation Meta-Reinforcement](https://arxiv.org/2101.04750)
-  * Task: 1) Ant-Dir (reward, ant running to different directions. train: 75% directions. test: 25% directions. ) 2) Cheetah-Vel (reward, half cheetah running at different speeds. train: low speed, test: high speed. ) 3) Randomly to invert control joint. 
+  * Task: 1) Ant-Dir (reward, ant running to different directions. train: 75% directions. test: 25% directions. ) 2) Cheetah-Vel (reward, half cheetah running at different speeds. train: low speed, test: high speed. ) 3) Randomly to invert control joint. 4) random dynamic parameters. 
   * Approach: 1) linear network + adaptor network for last layer. 
   * Contribution: 1) better OOD performance 2) 8x sample efficiency. 
   * Limitation: 
