@@ -59,7 +59,7 @@ Not updating policy during the deployment.
   * Task: 1) Ant-Dir (reward, ant running to different directions. train: 75% directions. test: 25% directions. ) 2) Cheetah-Vel (reward, half cheetah running at different speeds. train: low speed, test: high speed. ) 3) Randomly to invert control joint. 4) random dynamic parameters. 
   * Approach: 1) linear network + adaptor network for last layer. 
   * Contribution: 1) better OOD performance 2) 8x sample efficiency. 
-  * Limitation: 
+  * Limitation: 1) mimic a robust policy (policy dose not use extra information. )
 * [MBRL Meta learning](https://arxiv.org/abs/1803.11347) [🐙Code](https://github.com/iclavera/learning_to_adapt)
   * Task: disable motor, terrain change, block physical properties -> **Environment parameters in OOD cases.**
   * Approach: MBRL + Meta RL 
